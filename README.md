@@ -98,6 +98,10 @@ meta-knowledge-translator/
 
 If this skill helps you get sharper results from AI, please give it a **Star ⭐**! Issues and PRs sharing great cross-domain "keys" are always welcome.
 
+## Acknowledgements
+
+Inspired by Xiaohongshu creator **大师的AI小灶** on unlocking AI's expert capabilities through domain meta-knowledge, further generalized and engineered into a domain-agnostic Agent Skill.
+
 ## License
 
 [MIT](./LICENSE)
