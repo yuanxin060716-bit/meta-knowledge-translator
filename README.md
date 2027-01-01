@@ -14,10 +14,11 @@ Most people hit a ceiling with AI not because the AI lacks knowledge, but becaus
 
 | What You Say (Plain Language) | Generic AI Output | With `meta-knowledge-translator` (Unlocked Key) |
 | :--- | :--- | :--- |
-| *"Make a workbench that both beginners and power users like."* | Dumps every button, tooltip, and edge-case warning onto one cluttered screen. | Applies **Progressive Disclosure** & **Hick's Law** — keeps core flows clean while surfacing advanced options & real-time errors appropriately. |
-| *"I collected 30 viral copywriting rules, why are results still hit-or-miss?"* | Blindly tries to satisfy all 30 rules at once, producing stiff copy. | Designs an **Ablation Study** — removes one rule at a time to isolate what actually drives real-world engagement. |
-| *"Invest my savings for high upside without losing my shirt."* | Lists generic "balanced" fund categories. | Applies **Barbell Strategy** — pairs an ultra-safe floor with a small, asymmetric high-upside allocation to cap downside risk. |
-| *"Use game-like motivation for students, but not just points and badges."* | Suggests a basic leaderboard and point counter. | Combines **Self-Determination Theory (SDT)** & **Flow** — designs autonomy, competence, and matched challenge progression. |
+| *"Make a presentation deck—it always looks fancy but lacks focus."* | Dumps pretty slides with scattered bullet points and weak flow. | Applies the **Pyramid Principle** — leads with the core conclusion, groups supporting arguments logically, and enforces one clear takeaway per slide. |
+| *"Here is past team data—predict who wins the World Cup match."* | Either refuses to predict or guesses vague odds off the top of its head. | Applies **Monte Carlo Simulation** — models team stats and random variables over thousands of simulated matches to output a grounded probability distribution. |
+| *"Generate a product promo video—the motion always feels stiff."* | Produces flat, mechanical transitions without weight or timing. | Applies **Disney's 12 Principles of Animation** — introduces anticipation, ease-in/ease-out, and follow-through for fluid, watchable motion. |
+| *"Build an HTML page or product demo—users can't find the main point."* | Spreads elements evenly across the screen with no clear focal path. | Applies the **F-Pattern** — aligns primary headlines and key actions along the natural top-and-left eye-scanning path. |
+| *"Generate 4+ original IP characters at once—they all look the same."* | Changes outfit colors while keeping identical faces, builds, and poses. | Applies the **Silhouette Principle** — forces distinct heights, proportions, silhouettes, and signature traits so every character is recognizable even as a black shadow. |
 
 > **Domain-Agnostic by Design**: Works across UX design, finance, statistics, storytelling, animation, pedagogy, supply chain, negotiation, and any field with established mental models.
 
